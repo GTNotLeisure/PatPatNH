@@ -4,7 +4,10 @@ import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.item.ItemStack;
 
+import com.hfstudio.patpat.common.compat.BackhandCompat;
 import com.hfstudio.patpat.config.PatPatConfig;
+
+import cpw.mods.fml.common.Loader;
 
 public class PatPatInteractionPolicy {
 
@@ -31,6 +34,9 @@ public class PatPatInteractionPolicy {
     public static boolean isMainHandEmpty(EntityPlayer player) {
         if (player == null) {
             return true;
+        }
+        if (Loader.isModLoaded("backhand") && BackhandCompat.isUsingOffhand(player)) {
+            return false;
         }
         return isMainHandEmpty(player.getCurrentEquippedItem());
     }
