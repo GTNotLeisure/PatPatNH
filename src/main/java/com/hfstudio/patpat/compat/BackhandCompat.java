@@ -1,4 +1,4 @@
-package com.hfstudio.patpat.common.compat;
+package com.hfstudio.patpat.compat;
 
 import net.minecraft.entity.player.EntityPlayer;
 
