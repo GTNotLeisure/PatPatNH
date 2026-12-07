@@ -22,6 +22,7 @@ import cpw.mods.fml.common.network.simpleimpl.SimpleNetworkWrapper;
     modid = PatPat.MODID,
     version = Tags.VERSION,
     name = PatPat.MODNAME,
+    dependencies = "after:backhand",
     guiFactory = "com.hfstudio.patpat.config.PatPatGuiFactory",
     acceptableRemoteVersions = "*",
     acceptedMinecraftVersions = "[1.7.10]")
